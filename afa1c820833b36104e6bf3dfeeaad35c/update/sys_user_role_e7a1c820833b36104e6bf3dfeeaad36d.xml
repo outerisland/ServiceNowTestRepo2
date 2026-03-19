@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>rBjrINlu7xjTc2aFf1QLYzJv5f9pBfPZRZBGzGRNfnw=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_745028_wam_tes_1.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-19 16:20:54</sys_created_on>
+        <sys_id>e7a1c820833b36104e6bf3dfeeaad36d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_745028_wam_tes_1.admin</sys_name>
+        <sys_package display_value="WAM Test 2 Application" source="x_745028_wam_tes_1">afa1c820833b36104e6bf3dfeeaad35c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WAM Test 2 Application">afa1c820833b36104e6bf3dfeeaad35c</sys_scope>
+        <sys_update_name>sys_user_role_e7a1c820833b36104e6bf3dfeeaad36d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-19 16:20:54</sys_updated_on>
+    </sys_user_role>
+</record_update>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_745028_wam_tes_1.WAM Test Script</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>WAM Test Script</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var WAM_Test_Script = Class.create();
+WAM_Test_Script.prototype = {
+    initialize: function() {
+    },
+
+    type: 'WAM_Test_Script'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-19 16:21:48</sys_created_on>
+        <sys_id>5ac10060833b36104e6bf3dfeeaad318</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>WAM Test Script</sys_name>
+        <sys_package display_value="WAM Test 2 Application" source="x_745028_wam_tes_1">afa1c820833b36104e6bf3dfeeaad35c</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="WAM Test 2 Application">afa1c820833b36104e6bf3dfeeaad35c</sys_scope>
+        <sys_update_name>sys_script_include_5ac10060833b36104e6bf3dfeeaad318</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-19 16:21:48</sys_updated_on>
+    </sys_script_include>
+</record_update>
